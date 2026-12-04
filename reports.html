@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>무료 리포트 자료실 | 이지웨이 중국무역</title>
-<meta name="description" content="이지웨이가 공개하는 중국 공장 조사·수입·OEM·ODM 관련 무료 리포트 자료실입니다. 회원가입 없이 누구나 PDF·엑셀 자료를 다운로드할 수 있습니다.">
+<title>주간 리포트 자료실 | 이지웨이 중국무역</title>
+<meta name="description" content="매주 목요일, 이지웨이가 직접 조사한 중국 제조공장의 제조단가·MOQ·OEM 제작 조건 리포트를 공개합니다. 신규 리포트는 7일간 회원가입 없이 무료로 다운로드할 수 있습니다.">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <meta name="naver-site-verification" content="28a7c563643aefb58b962b238d9a97e0f471fe0b" />
 <link rel="stylesheet" href="style.css">
@@ -32,39 +32,57 @@
 
 <section class="hero">
   <div class="wrap">
-    <span class="hero-eyebrow">FREE REPORT ARCHIVE</span>
-    <h1>중국 공장·수입 실무를<br>정리한 무료 리포트를<br>받아보세요.</h1>
-    <p class="lede">이지웨이가 현장에서 직접 조사한 공장 비교, 수입 체크리스트, 인증·검수 관련 자료를 무료로 공개합니다. 회원가입이나 개인정보 입력 없이 바로 다운로드할 수 있습니다.</p>
+    <span class="hero-eyebrow">WEEKLY REPORT · 매주 목요일 공개</span>
+    <h1>매주 목요일,<br>돈 되는 중국 제조 정보를<br>공개합니다.</h1>
+    <p class="lede">이지웨이가 직접 조사한 중국 제조공장의 제조단가, MOQ, OEM 제작 조건을 확인하세요.</p>
+    <p class="report-notice">신규 리포트는 <strong>7일간 무료</strong>로 제공됩니다. 새로운 리포트를 놓치지 않도록 이지웨이 SNS를 팔로우해 주세요.</p>
     <div class="hero-actions">
-      <a href="https://open.kakao.com/o/sM7go6ge" class="btn btn-kakao" target="_blank" rel="noopener" data-kakao-link>카카오톡 빠른 견적문의</a>
-      <a href="contact.html" class="btn btn-ghost">견적문의 하기</a>
+      <a href="https://www.instagram.com/easyway_kr/" class="btn btn-primary" target="_blank" rel="noopener" data-track="sns_instagram">인스타그램 팔로우</a>
+      <a href="https://litt.ly/easyway_kr" class="btn btn-ghost" target="_blank" rel="noopener" data-track="sns_linkhub">이지웨이 링크 모음</a>
+      <a href="https://pf.kakao.com/_znxcvX/chat" class="btn btn-kakao" target="_blank" rel="noopener" data-kakao-link data-track="kakao_hero">카카오톡 빠른 견적문의</a>
     </div>
+  </div>
+</section>
+
+<section id="free-section" hidden>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2>지금 무료 공개 중</h2>
+    </div>
+    <p class="section-sub">공개일로부터 7일간 회원가입 없이 바로 다운로드할 수 있습니다. 기간이 끝나면 유료 리포트로 전환됩니다.</p>
+    <div id="free-grid" class="report-grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt" id="paid-section" hidden>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>지난 리포트</h2>
+    </div>
+    <p class="section-sub">무료 공개가 종료된 리포트입니다. 카카오톡으로 구매 문의를 주시면 입금 확인 후 PDF를 보내드립니다.</p>
+    <div id="paid-grid" class="report-grid"></div>
+    <div class="report-more"><button type="button" id="more-btn" class="btn btn-ghost-dark" hidden>지난 리포트 더 보기</button></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div id="report-status" class="report-status" hidden></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="section-head">
-      <span class="section-num">01</span>
-      <h2>자료실</h2>
-    </div>
-    <p class="section-sub">최신 자료가 가장 위에 표시됩니다. 자료마다 PDF·엑셀 파일을 각각 다운로드할 수 있습니다.</p>
-
-    <div id="report-status" class="report-status" hidden></div>
-    <div id="report-grid" class="report-grid" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-num">02</span>
-      <h2>리포트와 비슷한 제품,<br>직접 소싱·생산하고 싶다면</h2>
+      <span class="section-num">03</span>
+      <h2>리포트 속 제품,<br>직접 소싱·생산하고 싶다면</h2>
     </div>
     <p class="section-sub">리포트에서 다룬 제품군과 유사한 공장 소싱, OEM·ODM 생산, 중국 수입대행이 필요하시면 편하게 상담해 주세요.</p>
     <div class="hero-actions">
-      <a href="https://open.kakao.com/o/sM7go6ge" class="btn btn-kakao" target="_blank" rel="noopener" data-kakao-link>카카오톡 빠른 견적문의</a>
-      <a href="contact.html" class="btn btn-primary">견적문의 하기</a>
+      <a href="https://pf.kakao.com/_znxcvX/chat" class="btn btn-kakao" target="_blank" rel="noopener" data-kakao-link data-track="kakao_bottom">카카오톡 빠른 견적문의</a>
+      <a href="contact.html" class="btn btn-primary">이메일 견적문의</a>
     </div>
   </div>
 </section>
@@ -78,247 +96,274 @@
 
 <script>
 /* =========================================================
-   무료 리포트 자료실
-   - 데이터 출처: 구글시트 "이지웨이 무료 리포트 목록"
-     (직원은 이 시트에 한 줄만 추가하면 됩니다 — 깃허브 접속 불필요)
-   - 파일 출처: 구글드라이브 "이지웨이 무료 리포트 파일함" 폴더
-     (PDF·엑셀을 이 폴더에 올리고, 생성된 공유 링크를 시트에 붙여넣기)
-   - 날짜(C열) 기준 내림차순(최신 우선) 정렬
-   - 회원가입/로그인 없이 바로 다운로드
-   - URL의 UTM 파라미터(utm_source 등)를 다운로드/상담 링크·클릭 이벤트에 전달
-     → 인스타/유튜브/틱톡/블로그마다 reports.html?utm_source=instagram 같은
-       링크를 따로 만들어 공유하면, 애널리틱스 연결 시 경로별 다운로드 추이를
-       구분할 수 있습니다.
-
-   ---------------------------------------------------------
-   [리포트 추가 방법 — 코드 수정 없이 구글시트만 편집]
-   1) "이지웨이 무료 리포트 파일함" 구글드라이브 폴더에 PDF·
-      (있다면) 엑셀 파일을 업로드
-   2) 업로드한 파일마다 마우스 오른쪽 클릭 → 공유 → 링크 복사
-   3) "이지웨이 무료 리포트 목록" 구글시트에 새 줄 추가:
-      제목 / 설명 / 날짜(YYYY-MM-DD) / PDF 링크 / 엑셀 링크
-   4) 저장만 하면 1~2분 내로 이 페이지에 최신순으로 자동 반영됩니다.
+   주간 리포트 자료실 (매주 목요일 신규 · 7일 무료 → 유료 전환)
+   - 데이터: 구글시트 (직원은 시트에 한 줄 추가만 하면 됨)
+   - 상태는 한국시간(KST) 날짜 기준으로 자동 전환
+       공개시작일 전 → 숨김
+       시작일 ~ 무료종료일(당일 포함) → 무료(다운로드 가능)
+       무료종료일 다음날부터 → 유료(무료 공개 종료 · 구매 문의)
+   - 무료종료일을 비우면 공개시작일 + 6일(=7일간 무료)
+   - 상태 칸에 '무료'/'유료'/'비공개'를 적으면 날짜와 무관하게 강제
+   - 유료 카드에는 PDF 링크를 화면에 쓰지 않음
+     (진짜 차단은 드라이브에서 파일 공유를 해제해야 함)
    ========================================================= */
-
 (function () {
   var SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/17nruQhsCWvmppy1P25hBrAt0hZF8UG_g8SPpwdD4-MQ/export?format=csv&gid=0';
+  var KAKAO_URL = 'https://pf.kakao.com/_znxcvX/chat';
+  var DEFAULT_PRICE = 9900;
+  var PAGE_SIZE = 12;
+  var GA_ID = ''; // 예: 'G-XXXXXXXXXX' (구글 애널리틱스4 측정 ID를 넣으면 클릭 통계 수집)
 
-  var grid = document.getElementById('report-grid');
-  var statusEl = document.getElementById('report-status');
-
-  function showStatus(msg) {
-    statusEl.hidden = false;
-    statusEl.textContent = msg;
+  if (GA_ID) {
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
   }
 
-  // 현재 페이지 URL의 utm_* 파라미터 모음
+  var freeSec = document.getElementById('free-section');
+  var paidSec = document.getElementById('paid-section');
+  var freeGrid = document.getElementById('free-grid');
+  var paidGrid = document.getElementById('paid-grid');
+  var statusEl = document.getElementById('report-status');
+  var moreBtn = document.getElementById('more-btn');
+
+  function showStatus(msg) { statusEl.hidden = false; statusEl.textContent = msg; }
+
   function getUtmParams() {
-    var params = new URLSearchParams(window.location.search);
     var out = {};
-    params.forEach(function (value, key) {
-      if (key.toLowerCase().indexOf('utm_') === 0) out[key] = value;
+    new URLSearchParams(window.location.search).forEach(function (v, k) {
+      if (k.toLowerCase().indexOf('utm_') === 0) out[k] = v;
     });
     return out;
   }
-
   function withUtm(url) {
-    var utm = getUtmParams();
-    var keys = Object.keys(utm);
-    if (!url || keys.length === 0) return url;
-    var out = new URLSearchParams();
-    keys.forEach(function (k) { out.append(k, utm[k]); });
-    return url + (url.indexOf('?') > -1 ? '&' : '?') + out.toString();
+    var keys = Object.keys(getUtmParams());
+    if (!url || !keys.length) return url;
+    var u = getUtmParams(), o = new URLSearchParams();
+    keys.forEach(function (k) { o.append(k, u[k]); });
+    return url + (url.indexOf('?') > -1 ? '&' : '?') + o.toString();
+  }
+  function track(name, title) {
+    if (window.gtag) window.gtag('event', name, Object.assign({ report_title: title || '' }, getUtmParams()));
   }
 
-  // 날짜를 YYYY-MM-DD 로 통일 (26-11-19 / 2026.11.19 / 2026/11/19 / 2026-1-9 등 모두 허용)
+  // ---- 날짜 (한국시간 기준) ----
+  function todayKst() {
+    return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  }
   function normalizeDate(d) {
     if (!d) return '';
-    var parts = d.trim().split(/[-./\s]+/).filter(Boolean);
-    if (parts.length !== 3) return d.trim();
-    var y = parts[0], m = parts[1], day = parts[2];
+    var p = d.trim().split(/[-./\s]+/).filter(Boolean);
+    if (p.length !== 3) return '';
+    var y = p[0], m = p[1], day = p[2];
+    if (!/^\d+$/.test(y + m + day)) return '';
     if (y.length === 2) y = '20' + y;
     if (m.length === 1) m = '0' + m;
     if (day.length === 1) day = '0' + day;
-    return y + '-' + m + '-' + day;
+    var s = y + '-' + m + '-' + day;
+    var t = new Date(s + 'T00:00:00Z');
+    if (isNaN(t.getTime()) || t.toISOString().slice(0, 10) !== s) return '';
+    return s;
   }
-
-  function formatDate(d) {
-    if (!d) return '';
-    var parts = d.split('-');
-    if (parts.length !== 3) return d;
-    return parts[0] + '.' + parts[1] + '.' + parts[2];
+  function addDays(s, n) {
+    var t = new Date(s + 'T00:00:00Z');
+    t.setUTCDate(t.getUTCDate() + n);
+    return t.toISOString().slice(0, 10);
   }
+  function diffDays(a, b) { // a - b (일)
+    return Math.round((new Date(a + 'T00:00:00Z') - new Date(b + 'T00:00:00Z')) / 86400000);
+  }
+  function fmt(s) { return s ? s.replace(/-/g, '.') : ''; }
+  function fmtShort(s) { var p = s.split('-'); return parseInt(p[1], 10) + '.' + parseInt(p[2], 10); }
 
-  // 구글드라이브 공유 링크(어떤 형태든)에서 파일 ID만 추출
+  // ---- 구글드라이브 ----
   function driveFileId(url) {
     if (!url) return null;
     var m = url.match(/\/d\/([a-zA-Z0-9_-]{15,})/) || url.match(/[?&]id=([a-zA-Z0-9_-]{15,})/);
     return m ? m[1] : null;
   }
-
   function driveDownloadUrl(url) {
     var id = driveFileId(url);
     return id ? ('https://drive.google.com/uc?export=download&id=' + id) : url;
   }
-
-  // 다운로드 클릭 로깅 훅.
-  // 나중에 "다운로드 전 신청 폼(이름·연락처·제품)"으로 바꾸고 싶을 때는
-  // 이 함수 안에서 모달을 띄우고, 제출 후에만 실제 다운로드가 일어나도록
-  // return false; 로 기본 다운로드를 막은 뒤 처리하면 됩니다.
-  function onDownloadClick(title, fileType) {
-    if (window.gtag) {
-      var utm = getUtmParams();
-      window.gtag('event', 'file_download', Object.assign({
-        report_title: title,
-        file_type: fileType
-      }, utm));
-    }
-    return true;
+  function imageUrl(url) {
+    if (!url) return '';
+    var id = driveFileId(url);
+    return id ? ('https://drive.google.com/thumbnail?id=' + id + '&sz=w1000') : url;
   }
 
-  // ---- 아주 단순한 CSV 파서 (따옴표/쉼표/줄바꿈 포함 셀 지원) ----
+  // ---- CSV ----
   function parseCsv(text) {
-    var rows = [];
-    var row = [];
-    var field = '';
-    var inQuotes = false;
+    var rows = [], row = [], field = '', q = false;
     for (var i = 0; i < text.length; i++) {
       var c = text[i];
-      if (inQuotes) {
-        if (c === '"') {
-          if (text[i + 1] === '"') { field += '"'; i++; }
-          else { inQuotes = false; }
-        } else {
-          field += c;
-        }
+      if (q) {
+        if (c === '"') { if (text[i + 1] === '"') { field += '"'; i++; } else { q = false; } }
+        else field += c;
       } else {
-        if (c === '"') { inQuotes = true; }
+        if (c === '"') q = true;
         else if (c === ',') { row.push(field); field = ''; }
         else if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; }
-        else if (c === '\r') { /* skip */ }
-        else { field += c; }
+        else if (c !== '\r') field += c;
       }
     }
     if (field.length > 0 || row.length > 0) { row.push(field); rows.push(row); }
     return rows.filter(function (r) { return r.some(function (v) { return v !== ''; }); });
   }
-
-  function findCol(header, keyword) {
-    for (var i = 0; i < header.length; i++) {
-      if (header[i].indexOf(keyword) > -1) return i;
-    }
+  function findCol(header, kw) {
+    for (var i = 0; i < header.length; i++) if (header[i].indexOf(kw) > -1) return i;
     return -1;
   }
 
-  function rowsToReports(rows) {
-    if (rows.length < 2) return [];
-    var header = rows[0];
-    var col = {
-      title: findCol(header, '제목'),
-      description: findCol(header, '설명'),
-      date: findCol(header, '날짜'),
-      pdf: findCol(header, 'PDF'),
-      xlsx: findCol(header, '엑셀')
-    };
-    return rows.slice(1).map(function (r) {
-      return {
-        title: col.title > -1 ? r[col.title] : '',
-        description: col.description > -1 ? r[col.description] : '',
-        date: col.date > -1 ? normalizeDate(r[col.date]) : '',
-        pdf: col.pdf > -1 ? r[col.pdf] : '',
-        xlsx: col.xlsx > -1 ? r[col.xlsx] : ''
-      };
-    }).filter(function (r) { return r.title; });
+  function parsePrice(v) {
+    var n = parseInt(String(v || '').replace(/[^0-9]/g, ''), 10);
+    return n > 0 ? n : DEFAULT_PRICE;
   }
 
-  function renderCard(r) {
-    var card = document.createElement('article');
-    card.className = 'report-card';
+  // 행 → 리포트(상태 판정 포함). state: 'free' | 'paid' | 'hidden'
+  function resolve(r, today) {
+    var flag = (r.status || '').trim();
+    if (flag.indexOf('비공개') > -1) return 'hidden';
+    if (flag.indexOf('유료') > -1) return 'paid';
+    if (flag.indexOf('무료') > -1) return 'free';
+    if (!r.start) return 'paid';
+    if (today < r.start) return 'hidden';
+    return today > r.end ? 'paid' : 'free';
+  }
 
-    var body = document.createElement('div');
-    body.className = 'report-body';
+  function rowsToReports(rows, today) {
+    if (rows.length < 2) return [];
+    var h = rows[0];
+    var c = {
+      title: findCol(h, '제목'), desc: findCol(h, '설명'),
+      start: findCol(h, '공개시작'), end: findCol(h, '무료종료'),
+      pdf: findCol(h, 'PDF'), img: findCol(h, '이미지'),
+      price: findCol(h, '가격'), status: findCol(h, '상태'), teaser: findCol(h, '포함')
+    };
+    if (c.start < 0) c.start = findCol(h, '날짜');
+    function g(r, i) { return i > -1 && r[i] ? r[i].trim() : ''; }
+    return rows.slice(1).map(function (r) {
+      var start = normalizeDate(g(r, c.start));
+      var end = normalizeDate(g(r, c.end));
+      if (!end && start) end = addDays(start, 6);
+      var o = {
+        title: g(r, c.title), desc: g(r, c.desc), start: start, end: end,
+        pdf: g(r, c.pdf), img: g(r, c.img), price: parsePrice(g(r, c.price)),
+        status: g(r, c.status), teaser: g(r, c.teaser)
+      };
+      o.state = resolve(o, today);
+      return o;
+    }).filter(function (r) { return r.title && r.state !== 'hidden'; });
+  }
 
-    var dateEl = document.createElement('span');
-    dateEl.className = 'report-date';
-    dateEl.textContent = formatDate(r.date);
-    body.appendChild(dateEl);
+  // ---- 카드 ----
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function addImage(card, r) {
+    if (!r.img) return;
+    var wrap = el('div', 'report-thumb');
+    var im = document.createElement('img');
+    im.src = imageUrl(r.img); im.alt = r.title; im.loading = 'lazy';
+    im.onerror = function () { wrap.remove(); };
+    wrap.appendChild(im);
+    card.appendChild(wrap);
+  }
+  function kakaoBtn(label, cls, evt, title) {
+    var a = el('a', cls, label);
+    a.href = withUtm(KAKAO_URL); a.target = '_blank'; a.rel = 'noopener';
+    a.addEventListener('click', function () { track(evt, title); });
+    return a;
+  }
 
-    var h3 = document.createElement('h3');
-    h3.textContent = r.title || '제목 없음';
-    body.appendChild(h3);
-
-    if (r.description) {
-      var p = document.createElement('p');
-      p.textContent = r.description;
-      body.appendChild(p);
-    }
-
-    var actions = document.createElement('div');
-    actions.className = 'report-actions';
-
+  function freeCard(r, today) {
+    var card = el('article', 'report-card report-free');
+    addImage(card, r);
+    var b = el('div', 'report-body');
+    var left = diffDays(r.end, today);
+    var badge = el('span', 'report-badge badge-free', left <= 0 ? '무료 · 오늘 마감' : '무료 · D-' + left);
+    b.appendChild(badge);
+    b.appendChild(el('span', 'report-date', fmt(r.start) + ' 공개 · ' + fmtShort(r.end) + '까지 무료'));
+    b.appendChild(el('h3', '', r.title));
+    if (r.desc) b.appendChild(el('p', '', r.desc));
+    var act = el('div', 'report-actions');
     if (r.pdf) {
-      var pdfLink = document.createElement('a');
-      pdfLink.href = withUtm(driveDownloadUrl(r.pdf));
-      pdfLink.className = 'btn btn-primary btn-sm';
-      pdfLink.target = '_blank';
-      pdfLink.rel = 'noopener';
-      pdfLink.textContent = 'PDF 다운로드';
-      pdfLink.addEventListener('click', function () { onDownloadClick(r.title, 'pdf'); });
-      actions.appendChild(pdfLink);
+      var d = el('a', 'btn btn-primary btn-sm', 'PDF 무료 다운로드');
+      d.href = withUtm(driveDownloadUrl(r.pdf)); d.target = '_blank'; d.rel = 'noopener';
+      d.addEventListener('click', function () { track('file_download', r.title); });
+      act.appendChild(d);
     }
-
-    if (r.xlsx) {
-      var xlsxLink = document.createElement('a');
-      xlsxLink.href = withUtm(driveDownloadUrl(r.xlsx));
-      xlsxLink.className = 'btn btn-ghost-dark btn-sm';
-      xlsxLink.target = '_blank';
-      xlsxLink.rel = 'noopener';
-      xlsxLink.textContent = '엑셀 다운로드';
-      xlsxLink.addEventListener('click', function () { onDownloadClick(r.title, 'xlsx'); });
-      actions.appendChild(xlsxLink);
-    }
-
-    body.appendChild(actions);
-
-    var kakao = document.createElement('a');
-    kakao.href = withUtm('https://open.kakao.com/o/sM7go6ge');
-    kakao.className = 'report-kakao-link';
-    kakao.target = '_blank';
-    kakao.rel = 'noopener';
-    kakao.textContent = '이 자료 관련 OEM·수입대행 상담하기 →';
-    body.appendChild(kakao);
-
-    card.appendChild(body);
+    b.appendChild(act);
+    b.appendChild(kakaoBtn('이 자료 관련 OEM·수입대행 상담하기 →', 'report-kakao-link', 'kakao_report_free', r.title));
+    card.appendChild(b);
     return card;
   }
 
+  function paidCard(r) {
+    var card = el('article', 'report-card report-paid');
+    addImage(card, r);
+    var b = el('div', 'report-body');
+    b.appendChild(el('span', 'report-badge badge-paid', '무료 공개 종료'));
+    b.appendChild(el('span', 'report-date', fmt(r.start) + ' 공개'));
+    b.appendChild(el('h3', '', r.title));
+    if (r.desc) b.appendChild(el('p', '', r.desc));
+    if (r.teaser) {
+      var t = el('p', 'report-teaser');
+      t.appendChild(el('strong', '', '포함 내용 '));
+      t.appendChild(document.createTextNode(r.teaser));
+      b.appendChild(t);
+    }
+    b.appendChild(el('div', 'report-price', r.price.toLocaleString('ko-KR') + '원'));
+    var act = el('div', 'report-actions');
+    act.appendChild(kakaoBtn('리포트 구매 문의', 'btn btn-kakao btn-sm', 'purchase_inquiry', r.title));
+    act.appendChild(kakaoBtn('OEM·수입대행 상담', 'btn btn-ghost-dark btn-sm', 'kakao_report_paid', r.title));
+    b.appendChild(act);
+    card.appendChild(b);
+    return card;
+  }
+
+  var paidList = [], shown = 0;
+  function showMore() {
+    paidList.slice(shown, shown + PAGE_SIZE).forEach(function (r) { paidGrid.appendChild(paidCard(r)); });
+    shown = Math.min(shown + PAGE_SIZE, paidList.length);
+    moreBtn.hidden = shown >= paidList.length;
+  }
+  moreBtn.addEventListener('click', showMore);
+
+  var today = todayKst();
   fetch(SHEET_CSV_URL, { cache: 'no-store' })
-    .then(function (res) {
-      if (!res.ok) throw new Error('구글시트 응답 오류');
-      return res.text();
-    })
-    .then(function (csvText) {
-      var list = rowsToReports(parseCsv(csvText));
-      if (list.length === 0) {
-        showStatus('현재 등록된 리포트가 없습니다. 곧 새로운 자료를 올릴 예정입니다.');
-        return;
+    .then(function (res) { if (!res.ok) throw new Error('구글시트 응답 오류'); return res.text(); })
+    .then(function (txt) {
+      var list = rowsToReports(parseCsv(txt), today);
+      if (!list.length) { showStatus('현재 등록된 리포트가 없습니다. 매주 목요일 새로운 리포트가 공개됩니다.'); return; }
+      function byNew(a, b) { return (b.start || '').localeCompare(a.start || ''); }
+      var free = list.filter(function (r) { return r.state === 'free'; }).sort(byNew);
+      paidList = list.filter(function (r) { return r.state === 'paid'; }).sort(byNew);
+      if (free.length) { freeSec.hidden = false; free.forEach(function (r) { freeGrid.appendChild(freeCard(r, today)); }); }
+      if (paidList.length) { paidSec.hidden = false; showMore(); }
+      if (!free.length) {
+        showStatus('이번 주 무료 리포트는 곧 공개됩니다. 인스타그램을 팔로우하면 가장 먼저 알려드려요.');
       }
-      list.sort(function (a, b) {
-        return (b.date || '').localeCompare(a.date || '');
-      });
-      list.forEach(function (r) {
-        grid.appendChild(renderCard(r));
-      });
     })
     .catch(function (err) {
       showStatus('자료 목록을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.');
       console.error(err);
     });
 
-  // 카카오 상담 버튼(상단/하단 CTA)에도 UTM 전달
-  document.querySelectorAll('[data-kakao-link]').forEach(function (a) {
-    a.href = withUtm(a.getAttribute('href'));
+  document.querySelectorAll('[data-kakao-link]').forEach(function (a) { a.href = withUtm(a.getAttribute('href')); });
+  document.querySelectorAll('[data-track]').forEach(function (a) {
+    a.addEventListener('click', function () { track(a.getAttribute('data-track')); });
   });
+
+  // 테스트용 노출
+  window.__rpt = { normalizeDate: normalizeDate, addDays: addDays, resolve: resolve, rowsToReports: rowsToReports, parseCsv: parseCsv };
 })();
 </script>
 
