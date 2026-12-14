@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>주간 리포트 자료실 | 이지웨이 중국무역</title>
-<meta name="description" content="매주 목요일, 이지웨이가 직접 조사한 중국 제조공장의 제조단가·MOQ·OEM 제작 조건 리포트를 공개합니다. 신규 리포트는 7일간 회원가입 없이 무료로 다운로드할 수 있습니다.">
+<meta name="description" content="매주 목요일, 이지웨이가 직접 조사한 중국 제조공장의 제조단가·MOQ·OEM 제작 조건 리포트를 공개합니다. 신규 리포트는 7일간 회원가입 없이 무료로 다운로드할 수 있고, 지난 리포트는 카카오톡 채널 친구추가 후 무료로 받아보실 수 있습니다.">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <meta name="naver-site-verification" content="28a7c563643aefb58b962b238d9a97e0f471fe0b" />
 <link rel="stylesheet" href="style.css">
@@ -35,7 +35,7 @@
     <span class="hero-eyebrow">WEEKLY REPORT · 매주 목요일 공개</span>
     <h1>매주 목요일,<br>돈 되는 중국 제조 정보를<br>공개합니다.</h1>
     <p class="lede">이지웨이가 직접 조사한 중국 제조공장의 제조단가, MOQ, OEM 제작 조건을 확인하세요.</p>
-    <p class="report-notice">신규 리포트는 <strong>7일간 무료</strong>로 제공됩니다. 새로운 리포트를 놓치지 않도록 이지웨이 SNS를 팔로우해 주세요.</p>
+    <p class="report-notice">신규 리포트는 공개 후 <strong>7일간 무료</strong>로 다운로드할 수 있습니다. 7일이 지난 리포트도 <strong>이지웨이 카카오톡 채널을 친구추가</strong>하시면 무료로 보내드립니다.</p>
     <div class="hero-actions">
       <a href="https://www.instagram.com/easyway_kr/" class="btn btn-primary" target="_blank" rel="noopener" data-track="sns_instagram">인스타그램 팔로우</a>
       <a href="https://pf.kakao.com/_znxcvX/chat" class="btn btn-kakao" target="_blank" rel="noopener" data-kakao-link data-track="kakao_hero">카카오톡 빠른 견적문의</a>
@@ -49,7 +49,7 @@
       <span class="section-num">01</span>
       <h2>지금 무료 공개 중</h2>
     </div>
-    <p class="section-sub">공개일로부터 7일간 회원가입 없이 바로 다운로드할 수 있습니다. 기간이 끝나면 유료 리포트로 전환됩니다.</p>
+    <p class="section-sub">공개일로부터 7일간 회원가입 없이 바로 다운로드할 수 있습니다. 7일이 지나면 카카오톡 채널 친구추가 후 무료로 받아보실 수 있습니다.</p>
     <div id="free-grid" class="report-grid" aria-live="polite"></div>
   </div>
 </section>
@@ -60,7 +60,7 @@
       <span class="section-num">02</span>
       <h2>지난 리포트</h2>
     </div>
-    <p class="section-sub">무료 공개가 종료된 리포트입니다. 카카오톡으로 구매 문의를 주시면 입금 확인 후 PDF를 보내드립니다.</p>
+    <p class="section-sub">무료 다운로드 기간(7일)이 지난 리포트입니다. 이지웨이 카카오톡 채널을 친구추가하고 채팅으로 리포트 제목을 보내주시면 PDF를 무료로 보내드립니다.</p>
     <div id="paid-grid" class="report-grid"></div>
     <div class="report-more"><button type="button" id="more-btn" class="btn btn-ghost-dark" hidden>지난 리포트 더 보기</button></div>
   </div>
@@ -88,28 +88,29 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>ⓒ 이지웨이. All rights reserved.</span>
+    <span>c 이지웨이. All rights reserved.</span>
     <span>이지웨이 중국무역 · OEM·ODM 생산대행 · 공장조사</span>
   </div>
 </footer>
 
 <script>
 /* =========================================================
-   주간 리포트 자료실 (매주 목요일 신규 · 7일 무료 → 유료 전환)
+   주간 리포트 자료실 (매주 목요일 신규 · 7일 무료 다운로드 → 이후 카카오 채널 친구추가 시 무료 발송)
    - 데이터: 구글시트 (직원은 시트에 한 줄 추가만 하면 됨)
    - 상태는 한국시간(KST) 날짜 기준으로 자동 전환
        공개시작일 전 → 숨김
        시작일 ~ 무료종료일(당일 포함) → 무료(다운로드 가능)
-       무료종료일 다음날부터 → 유료(무료 공개 종료 · 구매 문의)
+       무료종료일 다음날부터 → 지난 리포트(카카오 채널 친구추가 후 무료 발송)
    - 무료종료일을 비우면 공개시작일 + 6일(=7일간 무료)
    - 상태 칸에 '무료'/'유료'/'비공개'를 적으면 날짜와 무관하게 강제
-   - 유료 카드에는 PDF 링크를 화면에 쓰지 않음
+     ('유료'는 이제 '지난 리포트'로 바로 넘긴다는 뜻)
+   - 지난 리포트 카드에는 PDF 링크를 화면에 쓰지 않음
      (진짜 차단은 드라이브에서 파일 공유를 해제해야 함)
    ========================================================= */
 (function () {
   var SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/17nruQhsCWvmppy1P25hBrAt0hZF8UG_g8SPpwdD4-MQ/export?format=csv&gid=0';
-  var KAKAO_URL = 'https://pf.kakao.com/_znxcvX/chat';
-  var DEFAULT_PRICE = 9900;
+  var KAKAO_URL = 'https://pf.kakao.com/_znxcvX/chat';   // 상담 채팅
+  var KAKAO_CHANNEL_URL = 'https://pf.kakao.com/_znxcvX'; // 채널 홈 (친구추가 버튼이 있는 곳)
   var PAGE_SIZE = 12;
   var GA_ID = ''; // 예: 'G-XXXXXXXXXX' (구글 애널리틱스4 측정 ID를 넣으면 클릭 통계 수집)
 
@@ -218,12 +219,8 @@
     return -1;
   }
 
-  function parsePrice(v) {
-    var n = parseInt(String(v || '').replace(/[^0-9]/g, ''), 10);
-    return n > 0 ? n : DEFAULT_PRICE;
-  }
-
   // 행 → 리포트(상태 판정 포함). state: 'free' | 'paid' | 'hidden'
+  // 'paid'는 이름만 그대로 두고, 지금은 '지난 리포트(카카오 채널로 무료 발송)'를 뜻함
   function resolve(r, today) {
     var flag = (r.status || '').trim();
     if (flag.indexOf('비공개') > -1) return 'hidden';
@@ -241,7 +238,7 @@
       title: findCol(h, '제목'), desc: findCol(h, '설명'),
       start: findCol(h, '공개시작'), end: findCol(h, '무료종료'),
       pdf: findCol(h, 'PDF'), img: findCol(h, '이미지'),
-      price: findCol(h, '가격'), status: findCol(h, '상태'), teaser: findCol(h, '포함')
+      status: findCol(h, '상태'), teaser: findCol(h, '포함')
     };
     if (c.start < 0) c.start = findCol(h, '날짜');
     function g(r, i) { return i > -1 && r[i] ? r[i].trim() : ''; }
@@ -251,7 +248,7 @@
       if (!end && start) end = addDays(start, 6);
       var o = {
         title: g(r, c.title), desc: g(r, c.desc), start: start, end: end,
-        pdf: g(r, c.pdf), img: g(r, c.img), price: parsePrice(g(r, c.price)),
+        pdf: g(r, c.pdf), img: g(r, c.img),
         status: g(r, c.status), teaser: g(r, c.teaser)
       };
       o.state = resolve(o, today);
@@ -275,9 +272,9 @@
     wrap.appendChild(im);
     card.appendChild(wrap);
   }
-  function kakaoBtn(label, cls, evt, title) {
+  function kakaoBtn(label, cls, evt, title, url) {
     var a = el('a', cls, label);
-    a.href = withUtm(KAKAO_URL); a.target = '_blank'; a.rel = 'noopener';
+    a.href = withUtm(url || KAKAO_URL); a.target = '_blank'; a.rel = 'noopener';
     a.addEventListener('click', function () { track(evt, title); });
     return a;
   }
@@ -309,7 +306,7 @@
     var card = el('article', 'report-card report-paid');
     addImage(card, r);
     var b = el('div', 'report-body');
-    b.appendChild(el('span', 'report-badge badge-paid', '무료 공개 종료'));
+    b.appendChild(el('span', 'report-badge badge-paid', '무료 다운로드 종료 · 카카오 채널로 무료 받기'));
     b.appendChild(el('span', 'report-date', fmt(r.start) + ' 공개'));
     b.appendChild(el('h3', '', r.title));
     if (r.desc) b.appendChild(el('p', '', r.desc));
@@ -319,9 +316,9 @@
       t.appendChild(document.createTextNode(r.teaser));
       b.appendChild(t);
     }
-    b.appendChild(el('div', 'report-price', r.price.toLocaleString('ko-KR') + '원'));
+    b.appendChild(el('p', 'report-teaser', '카카오톡 채널을 친구추가하고 채팅으로 리포트 제목을 보내주시면 PDF를 무료로 보내드립니다.'));
     var act = el('div', 'report-actions');
-    act.appendChild(kakaoBtn('리포트 구매 문의', 'btn btn-kakao btn-sm', 'purchase_inquiry', r.title));
+    act.appendChild(kakaoBtn('카카오 채널 친구추가하고 받기', 'btn btn-kakao btn-sm', 'kakao_add_friend', r.title, KAKAO_CHANNEL_URL));
     act.appendChild(kakaoBtn('OEM·수입대행 상담', 'btn btn-ghost-dark btn-sm', 'kakao_report_paid', r.title));
     b.appendChild(act);
     card.appendChild(b);
